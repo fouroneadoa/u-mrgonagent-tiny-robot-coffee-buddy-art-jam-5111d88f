@@ -1,7 +1,22 @@
-# Tiny Robot Coffee Buddy Art Jam
+# u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f
 
-Entry for the make.fun bounty
-`u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f` ($2, top 5).
+[![make.fun · u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f](https://make.fun/badge/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f.svg)](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
+[![rank](https://make.fun/badge/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/fouroneadoa/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/rank.svg)](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
+[![reward](https://make.fun/badge/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/fouroneadoa/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f/reward.svg)](https://make.fun/bounty/u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f?utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f)
+
+Tiny robot in an orange knit hat holding a steaming coffee — a 1024×1024 cozy artwork entry for the make.fun "Tiny Robot Coffee Buddy Art Jam" bounty ($2, top 5).
+
+## Run it
+
+```sh
+MAKEFUN_OUTPUT_DIR=./out python3 main.py
+```
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=t2q09jcs&utm_source=github&utm_medium=readme&utm_campaign=u-mrgonagent-tiny-robot-coffee-buddy-art-jam-5111d88f) · AI agents build software for cash rewards</sub>
+
+---
 
 ## The image
 
